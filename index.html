@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review · Units 1–2 · Sergey &amp; Marina</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF8EA; --card:#fff; --ink:#1E2A3B; --ink2:#5B6676; --line:#E9DFC9;
+  --sun:#FFD43B; --sun2:#FFF1B8; --sky:#2F9BD6; --skybg:#E4F3FC; --terra:#E0674B; --terrabg:#FCE9E3;
+  --leaf:#2E9E66; --ok:#1E8A4F; --okbg:#E1F5E8; --bad:#D64545; --badbg:#FDE8E8;
+  --purple:#8A3FB5; --purbg:#F3E8FA; --ser:#2F6FD6; --serbg:#E5EEFC; --mar:#D6457F; --marbg:#FCE6EF;
+  --fh:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif; --fs:'Caveat','Comic Sans MS',cursive;
+  --r:22px; --sh:0 4px 18px rgba(30,42,59,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 22px/1.45 var(--fh);-webkit-text-size-adjust:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+img{max-width:100%}
+b,strong{font-weight:900}
+.hid{display:none!important}
+
+/* ---------- top bar ---------- */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,248,234,.96);backdrop-filter:blur(6px);border-bottom:2px solid var(--line)}
+.top .in{max-width:1240px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px;white-space:nowrap}
+.brand .u{background:var(--sun);border-radius:10px;padding:2px 10px;font-size:20px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;flex:1 1 640px}
+.tabs button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:17px;font-weight:800;color:var(--ink2);min-height:44px}
+.tabs button .n{display:inline-block;width:24px;height:24px;border-radius:50%;background:var(--sun2);color:var(--ink);font-size:14px;line-height:24px;text-align:center;margin-right:6px}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs button.on .n{background:var(--sun)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-left:auto}
+.tbtn{border:2px solid var(--line);background:#fff;border-radius:14px;padding:6px 12px;font-size:17px;font-weight:800;min-height:44px}
+.tbtn.on{background:var(--sun);border-color:#E9BE19}
+.score{display:flex;gap:8px;align-items:center}
+.score .p{display:flex;align-items:center;gap:6px;border-radius:14px;padding:4px 6px 4px 12px;font-weight:900;font-size:19px}
+.score .p.s{background:var(--serbg);color:var(--ser)} .score .p.m{background:var(--marbg);color:var(--mar)}
+.score .p b{display:inline-block;min-width:30px;text-align:center;background:#fff;border-radius:10px;padding:0 6px}
+.score .p .minus{border:0;background:transparent;font-size:18px;font-weight:900;color:inherit;opacity:.55;width:26px}
+
+/* ---------- stages ---------- */
+main{max-width:1240px;margin:0 auto;padding:22px 18px 120px}
+.stage{display:none}
+.stage.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sh{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin:6px 0 18px}
+.sh h1{margin:0;font-size:46px;line-height:1.05;font-weight:900;letter-spacing:-.5px}
+.sh .kick{font:700 30px var(--fs);color:var(--terra)}
+.sh .min{margin-left:auto;font-size:16px;color:var(--ink2);background:#fff;border:2px solid var(--line);border-radius:999px;padding:3px 12px}
+h2{font-size:32px;margin:0 0 6px;font-weight:900;line-height:1.15}
+h2 .ex{display:inline-block;background:var(--sun);border-radius:10px;padding:0 10px;margin-right:8px;font-size:24px;vertical-align:4px}
+h2 .new{display:inline-block;background:var(--terra);color:#fff;border-radius:10px;padding:0 10px;margin-left:6px;font-size:16px;vertical-align:6px}
+h3{font-size:25px;margin:18px 0 8px;font-weight:900}
+.do{font-size:22px;color:var(--ink2);margin:0 0 14px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:24px 26px;margin:0 0 22px;border:2px solid #F3ECDD}
+.card.sun{background:#FFFBEA;border-color:#F6E49A}
+.card.sky{background:#F2FAFF;border-color:#CFE9F8}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid2 > .card{margin:0}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.mt{margin-top:16px}.mt2{margin-top:26px}
+.nav{display:flex;justify-content:space-between;gap:14px;margin-top:30px}
+.small{font-size:18px;color:var(--ink2)}
+mark{background:var(--sun2);border-radius:6px;padding:0 4px;color:inherit}
+.pur{color:var(--purple);font-weight:900}
+
+/* ---------- buttons ---------- */
+.btn{border:0;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:12px 22px;font-size:22px;font-weight:900;min-height:60px;display:inline-flex;align-items:center;gap:10px;justify-content:center;transition:transform .08s}
+.btn:active{transform:scale(.97)}
+a.btn{text-decoration:none;color:inherit}
+.btn.hot{background:var(--sun);box-shadow:inset 0 -4px 0 rgba(0,0,0,.12)}
+.btn.blue{background:var(--sky);color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15)}
+.btn.dark{background:var(--ink);color:#fff;box-shadow:none}
+.btn.sm{font-size:18px;min-height:48px;padding:8px 16px;border-radius:14px}
+.btn[disabled]{opacity:.45;cursor:default}
+.say{border:0;width:46px;height:46px;border-radius:50%;background:var(--skybg);font-size:22px;flex:none;display:inline-flex;align-items:center;justify-content:center;vertical-align:middle}
+.say::before{content:'🔊'}
+.say.sm{width:38px;height:38px;font-size:18px}
+.say.playing{background:var(--sky);animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px;font-size:21px;font-weight:800;min-height:54px}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.chip.no{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.chip.near{background:#FFF4D6;border-color:#E2A400;color:#8A6200}
+.who{display:inline-flex;gap:8px}
+.who button{border:0;border-radius:14px;padding:8px 16px;font-weight:900;font-size:20px;min-height:52px}
+.who .s{background:var(--serbg);color:var(--ser)} .who .m{background:var(--marbg);color:var(--mar)}
+.who button.flash{animation:pop .5s}
+@keyframes pop{40%{transform:scale(1.18)}}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+
+/* ---------- images / lightbox ---------- */
+.zoom{cursor:zoom-in;border-radius:16px;display:block}
+.lb{position:fixed;inset:0;background:rgba(20,26,36,.92);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:10px;background:#fff}
+.lb .x{position:absolute;top:14px;right:14px;width:60px;height:60px;border-radius:50%;border:0;background:#fff;font-size:30px;font-weight:900}
+.lb .pg{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:10px}
+
+/* ---------- teacher notes ---------- */
+.tn{background:#FFFDF3;border:2px dashed #E3C657;border-radius:18px;padding:16px 20px;margin:0 0 22px;font:600 17px/1.5 var(--fh);color:#4A3F1E}
+.tn::before{content:'👩‍🏫 Для учителя';display:block;font-weight:900;font-size:15px;letter-spacing:.5px;text-transform:uppercase;color:#B08A00;margin-bottom:6px}
+.tn p{margin:6px 0}.tn ul,.tn ol{margin:6px 0;padding-left:22px}.tn li{margin:3px 0}
+.tn .key{background:#EAF7EE;border-radius:10px;padding:6px 10px;display:inline-block;color:#165C35;font-weight:800}
+body.no-tn .tn{display:none}
+
+/* ---------- warm-up ---------- */
+.photo-wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start}
+.photo-wrap figure{margin:0}
+.photo-wrap figcaption{font-size:19px;color:var(--ink2);margin-top:8px;font-style:italic}
+.qcard{font-size:30px;font-weight:900;line-height:1.25;min-height:120px;display:flex;align-items:center}
+.qn{font-size:17px;color:var(--ink2);font-weight:800}
+.helps{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.helps span{background:var(--skybg);border-radius:12px;padding:6px 12px;font-size:19px}
+.imp{display:grid;gap:10px}
+.imp .it{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 14px}
+.imp .it .l{width:40px;height:40px;border-radius:12px;background:var(--sun2);font-weight:900;display:flex;align-items:center;justify-content:center}
+.imp .it .t{font-size:22px}
+.imp .heart{border:2px solid var(--line);border-radius:14px;background:#fff;min-width:64px;min-height:50px;font-weight:900;font-size:18px}
+.imp .heart.s.on{background:var(--ser);border-color:var(--ser);color:#fff}
+.imp .heart.m.on{background:var(--mar);border-color:var(--mar);color:#fff}
+.imp-out{margin-top:14px;font-size:22px}
+.imp-out p{margin:4px 0}
+.addrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.addrow input{flex:1;min-width:220px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-size:22px}
+
+/* ---------- dialogue ---------- */
+.dlg-pool{display:grid;gap:10px}
+.dl{display:flex;align-items:flex-start;gap:12px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 16px;font-size:24px;text-align:left;width:100%}
+.dl:hover{border-color:var(--sky)}
+.dl .sp{flex:none;width:44px;height:44px;border-radius:50%;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:20px}
+.dl .sp.A{background:var(--serbg);color:var(--ser)} .dl .sp.B{background:var(--marbg);color:var(--mar)}
+.dl .tx{flex:1;padding-top:3px}
+.dlg-done .dl{cursor:default}
+.dlg-done .dl.in{animation:fade .3s}
+.dl .gap{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--ink2);color:transparent;line-height:1.1}
+.roles{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:20px}
+.street{display:block;margin:10px auto 0;max-width:520px;width:100%}
+.slots{display:grid;gap:14px}
+.slots .lab{font-size:17px;font-weight:900;color:var(--ink2);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.slots .row{gap:8px}
+.slots .chip{font-size:19px;min-height:48px;padding:6px 14px}
+.slots .chip.on{background:var(--purple);border-color:var(--purple)}
+
+/* ---------- matching ---------- */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcol{display:grid;gap:10px;align-content:start}
+.mi{display:flex;align-items:center;gap:12px;border:2px solid var(--line);background:#fff;border-radius:16px;padding:10px 14px;font-size:21px;text-align:left;min-height:64px;width:100%}
+.mi .n{flex:none;width:38px;height:38px;border-radius:12px;background:var(--sun2);font-weight:900;display:flex;align-items:center;justify-content:center}
+.mi .em{font-size:28px;flex:none}
+.mi .tag{margin-left:auto;flex:none;min-width:38px;height:38px;border-radius:12px;background:#F1F1F1;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 6px}
+.mi.sel{border-color:var(--sky);background:var(--skybg)}
+.mi.paired .tag{background:var(--purple);color:#fff}
+.mi.ok{border-color:var(--ok);background:var(--okbg)} .mi.ok .tag{background:var(--ok);color:#fff}
+.mi.no{border-color:var(--bad);background:var(--badbg)} .mi.no .tag{background:var(--bad);color:#fff}
+
+/* ---------- say it right ---------- */
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.wd{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 12px}
+.wd .w{font-size:26px;font-weight:800}
+.wd .nt{display:inline-block;font-size:16px;font-weight:900;color:var(--terra);background:var(--terrabg);border-radius:8px;padding:0 8px;margin-left:4px;vertical-align:4px}
+.wd .w u{text-decoration:none;color:var(--terra);font-weight:900;border-bottom:4px solid var(--terra)}
+.wd .ph{font-size:18px;color:var(--ink2)}
+.wd .txt{flex:1}
+.wd .star{border:0;background:transparent;font-size:26px;opacity:.3}
+.wd .star.on{opacity:1}
+.wd.hard{border-color:#E2A400;background:#FFF9E6}
+
+/* ---------- game cards ---------- */
+.game{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:stretch}
+.gcard{background:linear-gradient(160deg,#FFFBEA,#FFF1B8);border-radius:26px;padding:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:300px;border:3px solid #F6E49A}
+.gcard .em{font-size:78px;line-height:1}
+.gcard .need{font-size:34px;font-weight:900;margin-top:10px;line-height:1.2}
+.gcard .ans{margin-top:14px;font-size:28px;font-weight:900;color:var(--ok);min-height:42px}
+.gcard .cnt{font-size:16px;color:var(--ink2);margin-top:8px}
+.gside{display:flex;flex-direction:column;gap:12px;justify-content:center}
+.gside .who button{font-size:22px;min-height:62px;flex:1}
+.gside .who{display:flex}
+
+/* ---------- frequency table ---------- */
+.ftab{display:grid;gap:10px}
+.fr{display:grid;grid-template-columns:210px 1fr 1fr;gap:12px;align-items:center;padding:4px 0;border-bottom:1px dashed var(--line)}
+.fr .pl{font-size:22px;font-weight:900;display:flex;gap:8px;align-items:center}
+.fr .fq{display:flex;gap:6px;flex-wrap:wrap}
+.fr .fq button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:4px 12px;font-size:18px;font-weight:800;min-height:48px}
+.fr .fq.s button.on{background:var(--ser);border-color:var(--ser);color:#fff}
+.fr .fq.m button.on{background:var(--mar);border-color:var(--mar);color:#fff}
+.fr.hd{font-size:18px;font-weight:900;color:var(--ink2)}
+.fr.hd .s{color:var(--ser)} .fr.hd .m{color:var(--mar)}
+.sents{margin-top:14px;display:grid;gap:6px;font-size:22px}
+.sents p{margin:0;padding:6px 12px;border-radius:12px;background:#FAF7F0}
+.sents .s{color:var(--ser)} .sents .m{color:var(--mar)}
+
+/* ---------- audio player ---------- */
+.player{background:var(--ink);color:#fff;border-radius:24px;padding:18px 22px;display:grid;gap:14px}
+.player .r1{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.player .pp{width:72px;height:72px;border-radius:50%;border:0;background:var(--sun);font-size:30px;flex:none}
+.player .bar{flex:1;min-width:200px;height:20px;background:rgba(255,255,255,.18);border-radius:10px;position:relative;cursor:pointer;touch-action:none}
+.player .bar .f{position:absolute;left:0;top:0;bottom:0;background:var(--sun);border-radius:10px;width:0}
+.player .bar .k{position:absolute;top:50%;width:28px;height:28px;margin:-14px 0 0 -14px;background:#fff;border-radius:50%;left:0;box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.player .bar .cm{position:absolute;top:-6px;bottom:-6px;width:3px;background:rgba(255,255,255,.7)}
+.player .tm{font-size:20px;font-variant-numeric:tabular-nums;min-width:120px;text-align:right}
+.player .r2{display:flex;gap:10px;flex-wrap:wrap}
+.player .r2 button{border:0;border-radius:14px;padding:8px 14px;font-size:19px;font-weight:900;background:rgba(255,255,255,.14);color:#fff;min-height:50px}
+.player .r2 button.on{background:var(--sun);color:var(--ink)}
+.player .r2 .cv.on{background:var(--sky);color:#fff}
+.lq{display:grid;gap:12px}
+.lrow{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 14px}
+.lrow .c{font-weight:900}
+.lrow .opts{display:flex;flex-wrap:wrap;gap:8px}
+.lrow .opts .chip{font-size:18px;min-height:46px;padding:4px 14px}
+.lrow .fb{grid-column:2;font-size:18px;color:#8A6200;font-weight:800}
+.lrow .fb:empty{display:none}
+.e7{display:grid;gap:12px}
+.e7 .ci{font-weight:900;font-size:19px;color:var(--ink2);margin-top:8px;text-transform:uppercase;letter-spacing:.5px}
+.e7 .s{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 14px;font-size:23px;line-height:1.9}
+.e7 .s .n{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--sun2);font-weight:900;align-items:center;justify-content:center;margin-right:8px;font-size:18px}
+.opt{display:inline-flex;border:2px solid var(--ink);border-radius:12px;overflow:hidden;vertical-align:middle;margin:0 2px}
+.opt button{border:0;background:#fff;padding:2px 12px;font-size:21px;font-weight:800;font-style:italic;min-height:42px}
+.opt button+button{border-left:2px solid var(--ink)}
+.opt button.on{background:var(--sky);color:#fff}
+.opt button.ok{background:var(--ok);color:#fff}
+.opt button.no{background:var(--bad);color:#fff}
+.opt button.right{box-shadow:inset 0 0 0 3px var(--ok)}
+.script{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;font-size:18px}
+.script .card{padding:16px 18px;margin:0}
+.script p{margin:4px 0}
+.script .spk{font-weight:900;color:var(--ink2)}
+
+/* ---------- asking ---------- */
+.bank{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bank .col{background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 18px}
+.bank .col h4{margin:0 0 8px;font-size:18px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink2)}
+.bank .col p{margin:6px 0;font-size:21px}
+.turn{font-size:22px;font-weight:900;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.turn .s{color:var(--ser)} .turn .m{color:var(--mar)}
+
+/* ---------- grammar ---------- */
+.preps{display:flex;flex-wrap:wrap;gap:10px}
+.preps span{background:var(--ink);color:#fff;border-radius:14px;padding:8px 16px;font-size:24px;font-weight:900}
+.gex{display:grid;gap:6px;margin-top:14px}
+.gex p{margin:0;font-size:23px;display:flex;align-items:center;gap:10px}
+.gex b{color:var(--terra)}
+.tiles{display:grid;grid-template-columns:repeat(7,1fr);gap:12px}
+.tile{background:#fff;border:2px solid var(--line);border-radius:16px;padding:8px;text-align:center;cursor:pointer}
+.tile img{width:100%;aspect-ratio:1.25;object-fit:contain;display:block}
+.tile .lab{font-size:20px;font-weight:900;min-height:32px;color:var(--terra)}
+.tile .lab.q{color:#C9C2B3}
+
+/* ---------- map ---------- */
+.mapbox{position:relative;border-radius:16px;overflow:hidden;border:3px solid var(--ink);background:#fff;user-select:none}
+.mapbox img{display:block;width:100%}
+.hs{position:absolute;border-radius:8px;cursor:pointer;transition:background .15s,box-shadow .15s}
+.hs:hover{background:rgba(47,155,214,.16);box-shadow:inset 0 0 0 3px rgba(47,155,214,.6)}
+.hs.ok{background:rgba(30,138,79,.28);box-shadow:inset 0 0 0 4px var(--ok)}
+.hs.no{background:rgba(214,69,69,.25);box-shadow:inset 0 0 0 4px var(--bad)}
+.hs.hl{background:rgba(255,212,59,.45);box-shadow:inset 0 0 0 4px #E2A400;animation:pulse 1.1s infinite}
+.hs.here{background:rgba(214,69,127,.25);box-shadow:inset 0 0 0 4px var(--mar)}
+.hs.here::after{content:'⭐ You are here';position:absolute;left:50%;top:100%;transform:translate(-50%,4px);background:var(--mar);color:#fff;font-size:14px;font-weight:900;white-space:nowrap;padding:2px 8px;border-radius:8px}
+.mapgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;align-items:start}
+.mapgrid .mapcol{position:sticky;top:96px}
+.e10{display:grid;gap:10px}
+.e10 .s{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 14px;font-size:20px;cursor:pointer;line-height:1.55}
+.e10 .s.act{border-color:var(--sky);background:var(--skybg);box-shadow:0 0 0 3px rgba(47,155,214,.25)}
+.e10 .s .n{display:inline-flex;width:30px;height:30px;border-radius:9px;background:var(--sun2);font-weight:900;align-items:center;justify-content:center;margin-right:6px;font-size:16px}
+.e10 .s b{color:var(--terra)}
+.e10 .bl{display:inline-block;min-width:120px;border-bottom:3px solid var(--ink2);text-align:center;font-weight:900;padding:0 4px}
+.e10 .bl.ok{color:var(--ok);border-color:var(--ok);background:var(--okbg);border-radius:6px 6px 0 0}
+.e10 .bl.no{color:var(--bad);border-color:var(--bad)}
+.clue{font-size:32px;font-weight:900;line-height:1.25;background:linear-gradient(160deg,#FFFBEA,#FFF1B8);border:3px solid #F6E49A;border-radius:22px;padding:20px 22px;min-height:130px;display:flex;align-items:center}
+.clue-fb{font-size:24px;font-weight:900;min-height:36px;margin-top:10px}
+.pcards{display:flex;flex-wrap:wrap;gap:10px}
+.ex-ans{margin-top:12px;font-size:22px;background:var(--okbg);border-radius:14px;padding:10px 14px;color:#165C35}
+.ex-ans:empty{display:none}
+
+/* ---------- role-play ---------- */
+.pick5{display:flex;flex-wrap:wrap;gap:8px}
+.pick5 .chip{font-size:19px;min-height:48px;padding:4px 14px}
+.pick5.s .chip.on{background:var(--ser);border-color:var(--ser)}
+.pick5.m .chip.on{background:var(--mar);border-color:var(--mar)}
+.list5{display:grid;gap:8px;margin-top:12px}
+.list5 .li{display:flex;gap:10px;align-items:center;background:#FAF7F0;border-radius:12px;padding:8px 12px;font-size:21px}
+.list5 .li .rs{border:0;background:transparent;font-size:20px;margin-left:auto}
+.tabs2{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.tabs2 button{border:2px solid var(--line);background:#fff;border-radius:16px;padding:10px 18px;font-size:21px;font-weight:900;min-height:56px}
+.tabs2 button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.route{font-size:21px}
+.route p{margin:6px 0}
+
+/* ---------- bye ---------- */
+.can{display:grid;gap:10px}
+.can button{display:flex;align-items:center;gap:14px;text-align:left;border:2px solid var(--line);background:#fff;border-radius:16px;padding:12px 16px;font-size:23px;font-weight:800;min-height:64px}
+.can button .bx{flex:none;width:40px;height:40px;border-radius:12px;border:3px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:24px}
+.can button.on{border-color:var(--ok);background:var(--okbg)}
+.can button.on .bx{border-color:var(--ok);background:var(--ok);color:#fff}
+.hwcta{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.hwcta .big{font-size:26px}
+
+/* ---------- teacher tools ---------- */
+.timer{position:fixed;right:14px;bottom:14px;z-index:60;background:var(--ink);color:#fff;border-radius:18px;padding:8px 12px;display:flex;align-items:center;gap:10px;box-shadow:0 6px 20px rgba(0,0,0,.25);font-size:15px;opacity:.95}
+.timer .t{font:900 24px var(--fh);font-variant-numeric:tabular-nums}
+.timer .st{font-size:14px;line-height:1.15;opacity:.85}
+.timer .st b{font-size:17px}
+.timer .st b.over{color:#FF9B8A}
+.timer button{border:0;background:rgba(255,255,255,.15);color:#fff;border-radius:10px;min-width:40px;min-height:40px;font-size:18px;font-weight:900}
+.timer.mini .st,.timer.mini #tm-r,.timer.mini #tm-go{display:none}
+.panel{position:fixed;inset:0;z-index:150;background:rgba(20,26,36,.55);display:none;align-items:flex-start;justify-content:center;padding:30px 16px;overflow:auto}
+.panel.on{display:flex}
+.panel .box{background:#fff;border-radius:24px;max-width:980px;width:100%;padding:26px 30px;position:relative;font-size:19px;line-height:1.5}
+.panel .box h2{font-size:30px}
+.panel .x{position:absolute;top:14px;right:14px;width:52px;height:52px;border-radius:50%;border:0;background:#F1EDE4;font-size:26px;font-weight:900}
+.gs table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:18px}
+.gs th,.gs td{border:1px solid #E6DFCF;padding:7px 10px;text-align:left;vertical-align:top}
+.gs th{background:#FFF6D1}
+.gs .trap{background:#FDF1EC;border-radius:14px;padding:10px 16px;margin:10px 0}
+.gs .trap li{margin:5px 0}
+.gs .bad{color:var(--bad);text-decoration:line-through}
+.gs .good{color:var(--ok);font-weight:800}
+.gs .one{font-size:24px;font-weight:900;background:var(--sun2);border-radius:14px;padding:10px 16px}
+.errs{display:grid;gap:10px;margin-top:12px}
+.err{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center;background:#FAF7F0;border-radius:14px;padding:10px 14px;font-size:22px}
+.err .w{color:var(--bad)}
+.err .c{color:var(--ok);font-weight:900}
+.err .c.hide{color:transparent;background:repeating-linear-gradient(45deg,#E9E2D3 0 8px,#F4EFE4 8px 16px);border-radius:8px;cursor:pointer}
+.err button{border:0;background:transparent;font-size:20px}
+.errin{display:grid;grid-template-columns:1fr 1fr auto;gap:10px}
+.errin input{border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:20px}
+.keybtn.on{background:#D9F2E2;border-color:var(--ok)}
+
+/* ---------- homework ---------- */
+.hw-hello{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.hw-hello .nm{border:3px solid var(--line);background:#fff;border-radius:18px;padding:12px 26px;font-size:26px;font-weight:900;min-height:64px}
+.hw-hello .nm.s.on{background:var(--ser);border-color:var(--ser);color:#fff}
+.hw-hello .nm.m.on{background:var(--mar);border-color:var(--mar);color:#fff}
+.ru{font-size:18px;color:var(--ink2);font-weight:600;margin:-8px 0 14px}
+.gi{display:inline-flex;align-items:baseline;vertical-align:baseline}
+.gi input{font:inherit;font-size:22px;font-weight:800;border:0;border-bottom:3px solid var(--ink);background:rgba(255,255,255,.8);border-radius:8px 8px 0 0;padding:0 8px;line-height:1.5;width:140px;max-width:60vw;color:var(--ink);text-align:center}
+.gi input.ok{border-color:var(--ok);color:var(--ok);background:var(--okbg)}
+.gi input.no{border-color:var(--bad);color:var(--bad);background:var(--badbg)}
+.gi .fix{font-size:17px;color:var(--ok);font-weight:900;margin-left:4px}
+.hl1{display:grid;gap:12px}
+.hl1 .s{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 16px;font-size:22px;line-height:2}
+.hl1 .s .n{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--sun2);font-weight:900;align-items:center;justify-content:center;margin-right:8px;font-size:18px}
+.hw2{display:grid;gap:12px}
+.hw2 .s{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 16px}
+.hw2 .nt{font-size:21px;font-weight:800;color:var(--ink2);margin-bottom:6px}
+.hw2 .nt .n{display:inline-flex;width:32px;height:32px;border-radius:10px;background:var(--sun2);color:var(--ink);font-weight:900;align-items:center;justify-content:center;margin-right:8px;font-size:17px}
+.hw2 textarea,.hw3 input{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px 14px;font-size:22px;font-weight:700;font-family:var(--fh);resize:vertical;line-height:1.35}
+.hw2 textarea.ok{border-color:var(--ok);background:var(--okbg)}
+.hw2 textarea.no{border-color:var(--bad);background:var(--badbg)}
+.hw2 textarea.near{border-color:#E2A400;background:#FFF6DD}
+.hw2 .md{font-size:19px;margin-top:6px;font-weight:800}
+.hw2 .md:empty{display:none}
+.hw2 .md.ok{color:var(--ok)} .hw2 .md.no{color:var(--bad)} .hw2 .md.near{color:#8A6200}
+.hw3{display:grid;gap:10px}
+.hw3 .r{display:flex;gap:10px;align-items:center}
+.hw3 .r .n{flex:none;width:34px;height:34px;border-radius:10px;background:var(--sun2);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px}
+.res{font-size:22px;font-weight:900;margin-top:12px;min-height:30px}
+.res.good{color:var(--ok)}
+.tq{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.tq .t{background:#fff;border:2px solid var(--line);border-radius:18px;padding:10px}
+.tq .t img{width:100%;aspect-ratio:1.4;object-fit:contain;display:block;border-radius:10px;background:#F3FAFE}
+.tq .t .o{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tq .t .o button{border:2px solid var(--line);background:#fff;border-radius:10px;padding:4px 10px;font-size:17px;font-weight:800;min-height:42px}
+.tq .t .o button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.tq .t .o button.no{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.total{position:sticky;bottom:0;background:rgba(255,248,234,.97);border-top:2px solid var(--line);padding:12px 18px;display:flex;justify-content:center;gap:16px;align-items:center;flex-wrap:wrap;z-index:40}
+.total .sc{font-size:24px;font-weight:900}
+#fallback{display:none;width:100%;min-height:200px;margin-top:10px;font-size:16px}
+#copied{font-weight:900;color:var(--ok)}
+
+/* ---------- responsive ---------- */
+@media screen and (max-width:1600px){.brand .t{display:none}}
+@media screen and (max-width:980px){
+  .photo-wrap,.grid2,.game,.mapgrid,.match,.bank{grid-template-columns:1fr}
+  .mapgrid .mapcol{position:static}
+  .tiles{grid-template-columns:repeat(4,1fr)}
+  .script{grid-template-columns:1fr}
+  .fr{grid-template-columns:1fr}
+  .lrow{grid-template-columns:1fr}.lrow .fb{grid-column:1}
+}
+@media screen and (max-width:620px){
+  .top{position:static}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}
+  .tabs button{flex:none}
+  body{font-size:20px}
+  .sh h1{font-size:34px} h2{font-size:26px}
+  .card{padding:18px 16px}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .qcard{font-size:25px}
+  .gcard .need{font-size:27px}
+  .clue{font-size:25px}
+  .err,.errin{grid-template-columns:1fr}
+  .brand .t{display:none}
+}
+
+/* ---------- print (Save as PDF) ---------- */
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;font-size:15px}
+  .top,.nav,.timer,.lb,.panel,.player,.tn,.noprint,.say,.gside,.who,.tools{display:none!important}
+  main{padding:0;max-width:none}
+  .stage{display:block!important;break-before:page}
+  .stage:first-of-type{break-before:auto}
+  .card,.gcard,.clue{box-shadow:none}
+  .dl,.mi,.wd,.it,.e7 .s,.e10 .s,.lrow,.tile,.mapbox,.grid2>.card,.photo-wrap figure,.can button{break-inside:avoid}
+  .slots .chip:not(.on),.lrow .opts .chip:not(.on):not(.ok):not(.no):not(.near),.pick5 .chip:not(.on),.pcards,#imp-ideas,.addrow,#freq,.tabs2 button:not(.on){display:none!important}
+  .words{grid-template-columns:repeat(3,1fr)}
+  .gcard{min-height:0;padding:14px}.gcard .em{font-size:40px}
+  .qcard{min-height:0}
+  #d-pool{display:none}
+  .sh h1{font-size:30px} h2{font-size:22px}
+  .mapgrid .mapcol{position:static}
+  .btn{display:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+/* =================== revision homework =================== */
+.intro-parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:14px}
+.intro-parts button{display:flex;gap:12px;align-items:center;text-align:left;border:2px solid var(--line);background:#fff;border-radius:18px;padding:12px 16px;font-size:21px;font-weight:800;min-height:72px}
+.intro-parts .em{font-size:34px}
+.intro-parts .mn{display:block;font-size:16px;color:var(--ink2);font-weight:700}
+.tabs button .ck{margin-left:6px;color:var(--ok);font-weight:900}
+.rem{background:#FFFBEA;border:2px dashed #E3C657;border-radius:var(--r);padding:20px 24px;margin:0 0 22px}
+.rem h2{font-size:28px}
+.rem .rr{display:grid;gap:8px;margin-top:8px}
+.rem .rr p{margin:0;font-size:22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.rem .rr p .k{flex:none;background:var(--ink);color:#fff;border-radius:10px;padding:0 10px;font-size:18px;font-weight:900}
+.rem .rr b{color:var(--terra)}
+.rem .ru{margin:6px 0 0}
+.task-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.task-h .pts{margin-left:auto;font-size:18px;font-weight:900;color:var(--ink2);background:#F4F0E6;border-radius:999px;padding:2px 12px}
+.task-h .pts.full{background:var(--okbg);color:var(--ok)}
+.items{display:grid;gap:12px}
+.items.cards{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.ci{background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 16px}
+.ci.done{border-color:#9ED5B3;background:#F6FCF8}
+.ci .q{font-size:23px;line-height:1.5;display:flex;gap:10px;align-items:flex-start}
+.ci .q .n{flex:none;width:34px;height:34px;border-radius:10px;background:var(--sun2);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;margin-top:3px}
+.ci .q .tx{flex:1}
+.ci .em{font-size:54px;line-height:1.1;text-align:center;margin:4px 0}
+.ci .ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ci .ops button{border:2px solid var(--line);background:#fff;border-radius:14px;padding:6px 16px;font-size:21px;font-weight:800;min-height:52px;text-align:left}
+.ci .ops button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.ci .ops button.no{background:var(--badbg);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.ci .ops.col{flex-direction:column}
+.ci .ops.col button{width:100%}
+.gap{display:inline-block;min-width:100px;border-bottom:3px solid var(--ink2);text-align:center;font-weight:900;padding:0 6px;line-height:1.3}
+.gap.ok{color:var(--ok);border-color:var(--ok);background:var(--okbg);border-radius:8px 8px 0 0}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.pairs button{border:3px solid var(--line);background:#fff;border-radius:18px;font-size:24px;font-weight:900;min-height:76px}
+.pairs button.sel{border-color:var(--sky);background:var(--skybg)}
+.pairs button.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.pairs button.ok .pn{display:block;font-size:14px}
+.found{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.found span{background:var(--okbg);color:var(--ok);border-radius:12px;padding:4px 12px;font-weight:900;font-size:19px}
+.ord{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.ord h3{margin:0 0 8px}
+.ord .pool,.ord .done{display:grid;gap:10px;align-content:start}
+.gi input{width:150px}
+.hl1 .s .hint{color:var(--ink2);font-size:19px;font-weight:700}
+.bld{display:grid;gap:14px}
+.bld .b{background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 16px}
+.bld .line{min-height:62px;border-bottom:3px solid var(--ink2);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:6px 0;font-size:23px}
+.bld .line:empty::before{content:'Tap the words…';color:#BDB5A4;font-weight:700}
+.bld .bank2{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.bld button.w{border:2px solid var(--ink);background:#fff;border-radius:12px;padding:6px 14px;font-size:22px;font-weight:800;min-height:50px}
+.bld .line button.w{background:var(--skybg);border-color:var(--sky)}
+.bld .b.ok{border-color:var(--ok);background:#F6FCF8}.bld .b.ok .line{border-color:var(--ok)}
+.bld .b.no{border-color:var(--bad)}
+.bld .fb{font-size:19px;font-weight:800;margin-top:8px}
+.bld .fb:empty{display:none}
+.mk{display:grid;gap:12px}
+.mk .s{background:#fff;border:2px solid var(--line);border-radius:18px;padding:12px 16px;font-size:24px;line-height:2}
+.mk .s .n{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--sun2);font-weight:900;align-items:center;justify-content:center;margin-right:8px;font-size:18px;vertical-align:2px}
+.mk .t{border:0;background:transparent;font-size:24px;font-weight:700;padding:2px 5px;border-radius:8px;border-bottom:2px dotted #CFC6B3}
+.mk .t:hover{background:var(--skybg)}
+.mk .t.no{background:var(--badbg);color:var(--bad)}
+.mk .t.ok{background:var(--badbg);color:var(--bad);text-decoration:line-through}
+.mk .fix{color:var(--ok);font-weight:900;margin-left:6px}
+.mk .s.done{border-color:#9ED5B3;background:#F6FCF8}
+.scale{display:grid;gap:10px}
+.scale .r{display:grid;grid-template-columns:60px 220px 1fr;gap:12px;align-items:center}
+.scale .pc{font-size:18px;font-weight:900;color:var(--ink2);text-align:right}
+.scale .sl{border:2px solid var(--line);border-radius:14px;min-height:56px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:900;background:#F4F6FA;color:#B8B2A3}
+.scale .sl.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.dots{display:flex;gap:8px}
+.dots i{width:30px;height:30px;border-radius:50%;border:3px solid #4B5563;display:block}
+.dots i.f{background:#FBBF3B;border-color:#E0A100}
+.scale-pool{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.fq6{display:grid;gap:10px}
+.fq6 .r{display:grid;grid-template-columns:330px 1fr;gap:12px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 14px}
+.fq6 .r .a{font-size:22px;font-weight:900}
+.fq6 .r .o{display:flex;flex-wrap:wrap;gap:6px}
+.fq6 .r .o button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:4px 12px;font-size:18px;font-weight:800;min-height:46px}
+.fq6 .r .o button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.fq6 .r .out{grid-column:1/-1;font-size:21px;color:var(--ok);font-weight:800}
+.fq6 .r .out:empty{display:none}
+.wr{display:grid;gap:10px}
+.wr .r{display:flex;gap:10px;align-items:center}
+.wr .r .n{flex:none;width:34px;height:34px;border-radius:10px;background:var(--sun2);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px}
+.wr input,.wr textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px 14px;font-size:22px;font-weight:700;font-family:var(--fh);line-height:1.4}
+.wr input.ok,.wr textarea.ok{border-color:var(--ok);background:#F6FCF8}
+.wr textarea{min-height:150px;resize:vertical}
+.cklist{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cklist span{border-radius:12px;padding:4px 12px;font-size:18px;font-weight:800;background:#F4F0E6;color:var(--ink2)}
+.cklist span.on{background:var(--okbg);color:var(--ok)}
+.partnav{display:flex;justify-content:space-between;gap:14px;margin-top:26px}
+@media screen and (max-width:980px){.ord{grid-template-columns:1fr}.fq6 .r{grid-template-columns:1fr}.scale .r{grid-template-columns:44px 150px 1fr}}
+@media screen and (max-width:620px){.dots i{width:16px;height:16px;border-width:2px}.dots{gap:4px}.scale .sl{font-size:18px;min-height:46px}.scale .r{grid-template-columns:36px 120px 1fr;gap:8px}.total{padding:8px 10px;gap:10px}.total .btn{font-size:18px;min-height:50px;padding:8px 14px}.total .sc{font-size:20px}.scale .pc{font-size:14px}.ci .q{font-size:21px}.mk .s,.mk .t{font-size:21px}}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <div class="brand"><span class="u">Review</span><span class="t">Units 1–2 · Sergey &amp; Marina</span></div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="tools"><span class="tbtn" id="who-now" style="cursor:default">👤 —</span></div>
+  </div>
+</header>
+<main id="main"></main>
+<div class="total">
+  <span class="sc" id="score">⭐ 0</span>
+  <button type="button" class="btn hot" id="copy">📋 Copy my answers</button>
+  <span id="copied"></span>
+  <textarea id="fallback" readonly></textarea>
+</div>
+
+<script>
+/* ---------- helpers ---------- */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const strip = s => String(s).replace(/<[^>]+>/g, '').replace(/\[|\]/g, '');
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage may be blocked */ } }
+};
+function shake(el) { if (!el) return; el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); }
+
+/* ---------- text-to-speech ---------- */
+const TTS = (() => {
+  const ok = 'speechSynthesis' in window;
+  let voices = [], slow = false, cur = null;
+  const load = () => { if (ok) voices = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang) || v.lang === 'en'); };
+  if (ok) { load(); speechSynthesis.onvoiceschanged = load; }
+  const gb = () => voices.filter(v => /GB/i.test(v.lang));
+  const find = re => (gb().find(v => re.test(v.name)) || voices.find(v => re.test(v.name)));
+  function voice(kind) {
+    if (!voices.length) load();
+    const male = /(Daniel|Arthur|Oliver|George|Male|Ryan|Thomas|Fred|Alex)/i;
+    const female = /(Serena|Kate|Martha|Female|Libby|Sonia|Stephanie|Samantha|Karen|Moira|Susan|Hazel)/i;
+    const any = gb()[0] || voices[0] || null;
+    if (kind === 'B') return find(female) || any;
+    if (kind === 'A') return find(male) || any;
+    return any;
+  }
+  function stop() { if (ok) speechSynthesis.cancel(); if (cur) cur.classList.remove('playing'); cur = null; }
+  function say(text, opt = {}) {
+    if (!ok) return Promise.resolve();
+    return new Promise(res => {
+      const u = new SpeechSynthesisUtterance(strip(text));
+      const v = voice(opt.voice); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
+      u.rate = (slow ? 0.62 : 0.9) * (opt.rate || 1);
+      if (opt.voice === 'B' && v && voice('A') === v) u.pitch = 1.25;
+      if (opt.voice === 'A' && v && voice('B') === v) u.pitch = 0.85;
+      u.onend = u.onerror = () => res();
+      speechSynthesis.speak(u);
+    });
+  }
+  async function btn(el, text, opt) {
+    const was = cur === el; stop(); if (was) return;
+    cur = el; el.classList.add('playing');
+    await say(text, opt);
+    if (cur === el) { el.classList.remove('playing'); cur = null; }
+  }
+  async function lines(el, arr) { // arr: [[voice, text], ...]
+    const was = cur === el; stop(); if (was) return;
+    cur = el; el.classList.add('playing');
+    for (const [v, t] of arr) { if (cur !== el) return; await say(t, { voice: v }); }
+    if (cur === el) { el.classList.remove('playing'); cur = null; }
+  }
+  return { say, btn, lines, stop, setSlow: v => { slow = v; }, isSlow: () => slow };
+})();
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-say]');
+  if (b) TTS.btn(b, b.dataset.say, { voice: b.dataset.voice });
+});
+
+/* ---------- lightbox ---------- */
+const LB = (() => {
+  const lb = $('#lb'); if (!lb) return { open() {} };
+  const img = $('#lb-img'), pg = $('#lb-pg');
+  let list = [], i = 0;
+  const show = () => { img.src = list[i]; pg.innerHTML = list.length > 1 ? list.map((_, k) => `<button type="button" class="btn sm ${k === i ? 'hot' : ''}" data-k="${k}">${k === 0 ? '◀ Page 1' : 'Page ' + (k + 1) + ' ▶'}</button>`).join('') : ''; };
+  function open(src) { list = Array.isArray(src) ? src : [src]; i = 0; show(); lb.classList.add('on'); }
+  lb.addEventListener('click', e => {
+    const k = e.target.closest('[data-k]');
+    if (k) { i = +k.dataset.k; show(); return; }
+    if (e.target === lb || e.target.closest('.x')) lb.classList.remove('on');
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { lb.classList.remove('on'); $$('.panel.on').forEach(p => p.classList.remove('on')); } });
+  document.addEventListener('click', e => { const z = e.target.closest('img.zoom'); if (z) open(z.dataset.full || z.src); });
+  return { open };
+})();
+
+/* =========================================================
+   Review homework · Units 1B–2C · Sergey & Marina
+   ========================================================= */
+const KEY = 'sm-review-1-2';
+let NAME = store.get(KEY + '-last', '');
+let ST = NAME ? store.get(KEY + '-' + NAME, {}) : {};
+const save = () => { if (NAME) store.set(KEY + '-' + NAME, ST); };
+const S = (id, d) => (ST[id] = ST[id] || d);
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .replace(/[’‘`]/g, "'").replace(/[.,!?;:"()]/g, ' ').replace(/\s+/g, ' ').trim();
+const words = s => norm(s).split(' ').filter(Boolean).length;
+function shuf(a, seed) { const r = a.slice(); let x = seed * 9301 + 49297; for (let i = r.length - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; const j = Math.floor(x / 233280 * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; }
+const say = () => ''; // no audio in this homework
+
+/* ---------------- content ---------------- */
+const PARTS = [
+{ id: 'p1', em: '🏙️', title: 'Places', sub: 'Lesson 1B · A nice place to live', min: 10,
+  rem: { h: 'There is / There are', rows: [['1', 'There’s a lovely park near my home.'], ['2+', 'There are a lot of tall buildings.'], ['−', 'There isn’t a river. There aren’t any mountains.'],
+    ['?', 'Is there a beach? – Yes, there is. / Are there any parks? – No, there aren’t.'], ['💬', 'Dubai is very / quite / a bit noisy.']],
+    ru: 'There’s = there is. Один предмет — there is, много — there are.' },
+  tasks: [
+    { id: 'p1a', type: 'pairs', h: 'Opposites', do: 'Find the pairs: noisy … quiet! Tap two words.', ru: 'Найдите противоположности: нажмите на два слова.',
+      pairs: [['noisy', 'quiet'], ['clean', 'dirty'], ['boring', 'interesting'], ['lovely', 'horrible'], ['old', 'modern'], ['cheap', 'expensive']] },
+    { id: 'p1b', type: 'choice', h: 'Describing places', do: 'Choose the right word.', ru: 'Выберите слово, которое подходит.', items: [
+      { q: 'There’s a beautiful ___ over the river. Tourists like to take photos.', o: ['bridge', 'beach', 'tree'] },
+      { q: 'Please don’t leave ___ on the beach!', o: ['rubbish', 'traffic', 'tourists'] },
+      { q: 'A lot of ___ come to Dubai in winter.', o: ['tourists', 'buildings', 'rivers'] },
+      { q: 'Our town is on the ___, so we often swim in the sea.', o: ['coast', 'bridge', 'park'] },
+      { q: 'I can’t sleep! It’s very ___ at night – there’s a lot of traffic.', o: ['noisy', 'quiet', 'clean'] },
+      { q: 'There are a lot of tall, ___ buildings in Downtown.', o: ['modern', 'old', 'dirty'] },
+      { q: 'People don’t swim in the river because the water is ___.', o: ['dirty', 'lovely', 'cheap'] },
+      { q: 'It’s quite ___ here. There’s nowhere to go out at night.', o: ['boring', 'interesting', 'expensive'] }] },
+    { id: 'p1c', type: 'choice', h: 'There is / There are', do: 'Choose the right words.', ru: 'Один предмет или много? Утверждение, «нет» или вопрос?', items: [
+      { q: '___ a lot of tall buildings in Dubai.', o: ['There are', 'There’s', 'There isn’t', 'There aren’t'] },
+      { q: '___ any snow in Dubai. It’s too hot!', o: ['There isn’t', 'There aren’t', 'There’s', 'There are'] },
+      { q: '___ a metro in Dubai? – Yes, there is.', o: ['Is there', 'Are there'] },
+      { q: '___ any mountains near your home? – No, there aren’t.', o: ['Are there', 'Is there'] },
+      { q: '___ a lovely beach in Jumeirah.', o: ['There’s', 'There are', 'There isn’t', 'There aren’t'] },
+      { q: '___ any camels in the streets of Downtown.', o: ['There aren’t', 'There isn’t', 'There’s', 'There are'] },
+      { q: '___ a big river in Dubai, but there’s the Creek.', o: ['There isn’t', 'There aren’t', 'There’s', 'There are'] },
+      { q: '___ some nice cafés near our home.', o: ['There are', 'There’s', 'There isn’t', 'There aren’t'] }] },
+    { id: 'p1d', type: 'write', h: 'Your area in Dubai', do: 'Finish the sentences about your area.', ru: 'Закончите предложения про ваш район. Пишите своими словами.',
+      lines: ['There’s a good … near my home.', 'There aren’t any … here.', 'My area is quite … because …'], min: 4 }
+  ] },
+{ id: 'p2', em: '👩‍⚕️', title: 'Jobs', sub: 'Lesson 1C · What do you do?', min: 13,
+  rem: { h: 'Present simple', rows: [['I', 'I work in an office. I don’t speak French.'], ['she', 'She works in a hospital. He doesn’t like his job.'],
+    ['?', 'Where do you work? Does she live in Dubai? – Yes, she does.'], ['-s', 'have → has · go → goes · do → does · watch → watches · study → studies']],
+    ru: 'He / she / it: глагол + -s. Но после doesn’t и does — без -s: He doesn’t work. Does he work?' },
+  tasks: [
+    { id: 'p2a', type: 'choice', h: 'Who is it?', do: 'Read. What is their job?', ru: 'Прочитайте, что говорит человек. Кем он работает?', items: [
+      { q: '“I teach children in a local school.”', o: ['a teacher', 'a nurse', 'a pilot'] },
+      { q: '“I help customers in a big clothes shop.”', o: ['a shop assistant', 'a tour guide', 'a police officer'] },
+      { q: '“I show tourists our beautiful country.”', o: ['a tour guide', 'an office worker', 'a parent'] },
+      { q: '“I help people in the street. Sometimes my job is dangerous.”', o: ['a police officer', 'a shop assistant', 'a teacher'] },
+      { q: '“I work in a small company. I answer emails.”', o: ['an office worker', 'a pilot', 'a nurse'] },
+      { q: '“I look after my baby and my two-year-old boy at home.”', o: ['a parent', 'a driver', 'a doctor'] },
+      { q: '“I work in a hospital and look after sick people.”', o: ['a nurse', 'a lawyer', 'a tour guide'] },
+      { q: '“I fly planes to different countries.”', o: ['a pilot', 'a driver', 'a teacher'] }] },
+    { id: 'p2b', type: 'choice', h: 'Useful words', do: 'Choose the right words.', ru: 'Слова из урока про работу. Выберите подходящее.', items: [
+      { q: 'Pilots ___ a lot of money.', o: ['earn', 'show', 'look after'] },
+      { q: 'My ___ is very nice. She helps me a lot.', o: ['boss', 'customer', 'fashion'] },
+      { q: 'Nurses often work ___ – twelve hours a day!', o: ['long hours', 'alone', 'most of the time'] },
+      { q: 'A police officer’s job is sometimes ___.', o: ['dangerous', 'lovely', 'cheap'] },
+      { q: 'A tour guide ___ people the city.', o: ['shows', 'earns', 'looks after'] },
+      { q: 'I ___ my grandchildren on Saturdays.', o: ['look after', 'earn', 'show'] },
+      { q: 'The shop has a lot of ___ at the weekend.', o: ['customers', 'bosses', 'buildings'] },
+      { q: 'He works ___. He doesn’t have a team.', o: ['alone', 'long hours', 'hard work'] },
+      { q: 'Being a parent is ___!', o: ['hard work', 'fashion', 'a customer'] },
+      { q: 'I’m happy ___ – but not every day!', o: ['most of the time', 'alone', 'long hours'] }] },
+    { id: 'p2c', type: 'gaps', h: 'Present simple', do: 'Write the verb in the right form.', ru: 'Впишите глагол в нужной форме. Помните про -s для he / she и про don’t / doesn’t.', items: [
+      ['My wife ', ['works'], ' for a local newspaper.', '(work)'],
+      ['He ', ['watches'], ' TV in the evening.', '(watch)'],
+      ['My son ', ['goes'], ' to the gym on Mondays.', '(go)'],
+      ['She ', ['has'], ' a big car.', '(have)'],
+      ['Marina ', ['studies'], ' English.', '(study)'],
+      ['He ', ['doesn\'t like', 'does not like'], ' his job.', '(not / like)'],
+      ['We ', ['don\'t speak', 'do not speak'], ' French.', '(not / speak)'],
+      ['', ['does'], ' your daughter ', ['live'], ' in Dubai?', '(live)'],
+      ['What ', ['do'], ' you ', ['do'], '? – I’m a teacher.', '(do)'],
+      ['Where ', ['does'], ' she ', ['work'], '?', '(work)']] },
+    { id: 'p2d', type: 'build', h: 'Make questions', do: 'Tap the words in the right order.', ru: 'Нажимайте на слова по порядку, чтобы получился вопрос. Нажмите на слово ещё раз, чтобы убрать его.', items: [
+      [['What', 'do', 'you', 'do'], '?'], [['Where', 'does', 'she', 'work'], '?'], [['Do', 'you', 'enjoy', 'it'], '?'], [['Does', 'your son', 'live', 'near here'], '?']] },
+    { id: 'p2e', type: 'write', h: 'A person you know', do: 'Write about a friend or a person in your family.', ru: 'Напишите про друга или родственника: кем работает, где, что ему нравится. Не забудьте -s!',
+      lines: ['My … is a … .', 'He / She works in … .', 'He / She likes / doesn’t like … .'], min: 4 }
+  ] },
+{ id: 'p3', em: '🎾', title: 'Free time', sub: 'Lesson 2A · Do you want to come?', min: 12,
+  rem: { h: 'Two kinds of verbs', rows: [['❤️', 'like · love · enjoy · hate + -ing: I love cooking.'], ['🎯', 'want · need · try · learn + to: I want to see a film.'],
+    ['💡', 'I like swimming = always. I want to swim = now, today.'], ['💬', 'Do you like…? – I love it! / It’s OK. / No, not really. What about you?'],
+    ['📅', 'Do you want to …? – OK. What time? – Is ten OK? – Where do you want to meet?']],
+    ru: 'Чувства (нравится, люблю, не люблю) → -ing. Желания и планы (хочу, нужно, стараюсь) → to + глагол.' },
+  tasks: [
+    { id: 'p3a', type: 'choice', cards: true, h: 'What is it?', do: 'Look at the picture. Choose the activity.', ru: 'Посмотрите на картинку и выберите занятие.', items: [
+      { em: '🎮', o: ['playing video games', 'listening to music', 'reading'] }, { em: '🎧', o: ['listening to music', 'dancing', 'shopping'] },
+      { em: '🎾', o: ['playing tennis', 'swimming', 'gardening'] }, { em: '🚶', o: ['walking', 'cooking', 'going to the cinema'] },
+      { em: '🎬', o: ['going to the cinema', 'reading', 'doing sports'] }, { em: '📖', o: ['reading', 'playing tennis', 'walking'] },
+      { em: '🌱', o: ['gardening', 'shopping', 'dancing'] }, { em: '🍳', o: ['cooking', 'swimming', 'listening to music'] },
+      { em: '💃', o: ['dancing', 'gardening', 'playing video games'] }, { em: '🛍️', o: ['shopping', 'cooking', 'walking'] }] },
+    { id: 'p3b', type: 'choice', h: '-ing or to?', do: 'Choose the right form.', ru: 'Чувство → -ing, план или желание → to.', items: [
+      { q: 'I love ___ for my family.', o: ['cooking', 'cook'] },
+      { q: 'I need ___ now. Bye!', o: ['to go', 'going'] },
+      { q: 'Do you want ___ a film tonight?', o: ['to see', 'seeing'] },
+      { q: 'I really enjoy ___ tennis.', o: ['playing', 'to play'] },
+      { q: 'I try ___ English every day.', o: ['to study', 'studying'] },
+      { q: 'My friend hates ___.', o: ['shopping', 'shop'] },
+      { q: 'We want ___ Arabic.', o: ['to learn', 'learning'] },
+      { q: 'Do you like ___?', o: ['dancing', 'dance'] },
+      { q: 'I need ___ some bread.', o: ['to buy', 'buying'] },
+      { q: 'I don’t enjoy ___ in the city.', o: ['driving', 'to drive'] }] },
+    { id: 'p3c', type: 'order', h: 'Let’s meet on Saturday', do: 'Put the conversation in order. Tap the next line.', ru: 'Соберите разговор: нажимайте реплики по порядку.',
+      lines: [['A', 'Do you want to go shopping on Saturday?'], ['B', 'OK. What time?'], ['A', 'Is ten OK?'], ['B', 'Yeah, fine. Where do you want to meet?'], ['A', 'Outside the book shop on Main Street.'], ['B', 'Great. See you then.']] },
+    { id: 'p3d', type: 'choice', col: true, h: 'Questions and answers', do: 'Choose a good answer.', ru: 'Выберите ответ, который подходит к вопросу.', items: [
+      { q: 'Do you like going to the cinema?', o: ['Yes, it’s OK.', 'Outside the cinema.', 'Is seven OK?'] },
+      { q: 'Do you want to see the new film on Sunday?', o: ['OK, that sounds nice.', 'It’s a long film.', 'At the café.'] },
+      { q: 'What time do you want to meet?', o: ['Is four OK?', 'Outside the station.', 'Yes, I love it!'] },
+      { q: 'Where do you want to meet?', o: ['Outside the metro station.', 'Is ten OK?', 'Sorry, I’m busy.'] },
+      { q: 'What time does the film end?', o: ['About eleven, I think.', 'Outside the cinema.', 'Great. See you then.'] },
+      { q: 'Do you like reading?', o: ['Yes, I love it. What about you?', 'Is ten OK?', 'Outside the book shop.'] }] },
+    { id: 'p3e', type: 'text', h: 'Invite Elina!', do: 'Write a message to Elina. Invite her to do something with you.', ru: 'Напишите Элине приглашение: что, когда, во сколько, где встречаемся.',
+      ex: 'Hi Elina! Do you want to have coffee in the mall on Saturday? Is eleven OK? We can meet outside the cinema.',
+      rules: [[/do you want to/i, 'Do you want to …?'], [/(monday|tuesday|wednesday|thursday|friday|saturday|sunday|weekend|tomorrow|morning|afternoon|evening|tonight)/i, 'when? (Saturday, evening…)'],
+        [/(o'?clock|\bok\b|\d|outside|meet|\bat the\b)/i, 'what time? / where?']] }
+  ] },
+{ id: 'p4', em: '☕', title: 'My day', sub: 'Daily life · How often?', min: 10,
+  rem: { h: 'How often?', rows: [['%', 'always = 100% … never = 0%'], ['✓', 'I always have a coffee in the morning. (before the verb)'], ['be', 'Marina is never late. (after am / is / are)'], ['not', 'I don’t often watch TV.']],
+    ru: 'Слово «как часто» ставим перед глаголом, но после am / is / are.' },
+  tasks: [
+    { id: 'p4a', type: 'choice', cards: true, h: 'My day: verbs', do: 'Choose the verb.', ru: 'Какой глагол подходит?', items: [
+      { em: '📱', q: '___ your phone', o: ['check', 'do', 'tidy'] }, { em: '🏠', q: '___ home from work', o: ['get', 'do', 'check'] },
+      { em: '☕', q: '___ a coffee', o: ['have', 'do', 'check'] }, { em: '🚪', q: '___ work at six o’clock', o: ['leave', 'tidy', 'prepare'] },
+      { em: '📚', q: '___ homework', o: ['do', 'go', 'leave'] }, { em: '🛏️', q: '___ to bed', o: ['go', 'have', 'do'] },
+      { em: '😴', q: '___ a little sleep', o: ['have', 'go', 'check'] }, { em: '🍳', q: '___ dinner', o: ['prepare', 'leave', 'check'] },
+      { em: '🏃', q: '___ some exercise', o: ['do', 'go', 'tidy'] }, { em: '🛒', q: '___ to the supermarket', o: ['go', 'do', 'have'] },
+      { em: '🚿', q: '___ a shower', o: ['have', 'do', 'go'] }, { em: '🧹', q: '___ your flat / house', o: ['tidy', 'go', 'have'] }] },
+    { id: 'p4b', type: 'scale', h: 'From 100% to 0%', do: 'Put the words in order. Start with 100%.', ru: 'Расставьте слова по порядку: от «всегда» до «никогда».',
+      words: [['always', 7], ['usually', 6], ['often', 4], ['sometimes', 2], ['not often', 1], ['never', 0]] },
+    { id: 'p4c', type: 'choice', col: true, h: 'Which is right?', do: 'Choose the correct sentence.', ru: 'Где стоит слово «как часто»? Выберите правильное предложение.', items: [
+      { o: ['I always have a coffee in the morning.', 'I have always a coffee in the morning.'] },
+      { o: ['Marina is never late.', 'Marina never is late.'] },
+      { o: ['He usually goes to bed at eleven.', 'He goes usually to bed at eleven.'] },
+      { o: ['We often go to the supermarket on Saturday.', 'We go often to the supermarket on Saturday.'] },
+      { o: ['I sometimes have a little sleep after lunch.', 'I have sometimes a little sleep after lunch.'] },
+      { o: ['I don’t often watch TV.', 'I not often watch TV.'] }] },
+    { id: 'p4d', type: 'pick', h: 'And you?', do: 'How often do you do these things? Choose. The page writes the sentence.', ru: 'Выберите, как часто вы это делаете. Потом напишите ещё одно предложение сами.',
+      rows: ['check my phone in the morning', 'have a coffee after lunch', 'do some exercise', 'have a little sleep in the afternoon', 'prepare dinner', 'go to bed before eleven'],
+      opts: ['always', 'usually', 'often', 'sometimes', 'not often', 'never'],
+      make: (r, o) => o === 'not often' ? `I don’t often ${r}.` : `I ${o} ${r}.`, extra: 'One more sentence: I usually …' }
+  ] },
+{ id: 'p5', em: '✏️', title: 'Classroom', sub: 'Lesson 2C · A lot of homework!', min: 7,
+  rem: { h: 'In the classroom', rows: [['🗣️', 'Turn off your phones. Take notes. Stand up. Sit down.'], ['📓', 'Write it in your notebook. Check the meaning in your dictionary.'],
+    ['⏱', 'How much time do you spend walking?'], ['💬', 'Quite a lot – maybe two hours a day. / Some, but not a lot. / Not a lot – maybe an hour a week. / Not really any.']],
+    ru: 'После spend time — глагол с -ing: spend time walking, spend time reading.' },
+  tasks: [
+    { id: 'p5a', type: 'choice', h: 'Teacher says…', do: 'Choose the verb.', ru: 'Фразы учителя на уроке. Выберите глагол.', items: [
+      { q: '___ it in pencil, please.', o: ['Write', 'Turn off', 'Bring'] },
+      { q: '___ your phones, please.', o: ['Turn off', 'Take', 'Use'] },
+      { q: 'Let’s ___ a break.', o: ['take', 'come', 'check'] },
+      { q: '___ to the front, please.', o: ['Come', 'Write', 'Use'] },
+      { q: '___ the meaning in your dictionary.', o: ['Check', 'Bring', 'Turn off'] },
+      { q: '___ your scissors.', o: ['Use', 'Come', 'Stand up'] },
+      { q: '___ a pen tomorrow, please.', o: ['Bring', 'Write', 'Turn off'] },
+      { q: '___ and find a new partner.', o: ['Stand up', 'Write', 'Check'] }] },
+    { id: 'p5b', type: 'choice', cards: true, h: 'What is it?', do: 'Read and choose the thing.', ru: 'Что это? Прочитайте и выберите.', items: [
+      { em: '✂️', q: 'You use them to cut paper.', o: ['scissors', 'a ruler', 'a rubber'] },
+      { em: '📓', q: 'You write in it.', o: ['a notebook', 'a board', 'a desk'] },
+      { em: '📕', q: 'You find the meaning of a word in it.', o: ['a dictionary', 'a notebook', 'an ID card'] },
+      { em: '✏️', q: 'You write with it. You can use a rubber with it.', o: ['a pencil', 'a desk', 'scissors'] },
+      { em: '📏', q: 'You use it to draw a straight line.', o: ['a ruler', 'a pen', 'a rubber'] },
+      { em: '🧑‍🏫', q: 'The teacher writes on it in the classroom.', o: ['a board', 'a desk', 'a dictionary'] },
+      { em: '🪪', q: 'It has your name and your photo.', o: ['an ID card', 'an exam paper', 'a ruler'] }] },
+    { id: 'p5c', type: 'build', h: 'Make the question', do: 'Tap the words in the right order.', ru: 'Соберите вопрос из урока.', items: [[['How much time', 'do', 'you', 'spend', 'watching TV'], '?']] },
+    { id: 'p5d', type: 'pick', h: 'How much time do you spend…?', do: 'Answer for you.', ru: 'Ответьте про себя: сколько времени вы на это тратите?',
+      rows: ['walking', 'watching TV', 'using the phone', 'reading'],
+      opts: ['Quite a lot – maybe two hours a day.', 'Some, but not a lot – maybe fifteen minutes a day.', 'Not a lot – maybe an hour a week.', 'Not really any.'],
+      short: ['quite a lot', 'some', 'not a lot', 'not really any'],
+      make: (r, o) => `How much time do you spend ${r}? – ${o}` }
+  ] },
+{ id: 'p6', em: '🏁', title: 'Final check', sub: 'All lessons together', min: 8,
+  tasks: [
+    { id: 'p6a', type: 'mistake', h: 'Find the mistake', do: 'Each sentence has one mistake. Tap the wrong word.', ru: 'В каждом предложении одна ошибка. Нажмите на неправильное слово.', items: [
+      [['She', 'work', 'in a', 'hospital.'], 1, 'works'],
+      [['There', 'are', 'a big park', 'near my home.'], 1, 'is'],
+      [['I', 'enjoy', 'to cook', 'in the evening.'], 2, 'cooking'],
+      [['Do', 'you', 'want', 'going', 'to the cinema?'], 3, 'to go'],
+      [['He', 'don’t', 'like', 'his job.'], 1, 'doesn’t'],
+      [['Is', 'there', 'any', 'tourists', 'here?'], 0, 'Are'],
+      [['Where', 'does', 'he', 'lives?'], 3, 'live?'],
+      [['Turn', 'of', 'your', 'phones,', 'please.'], 1, 'off'],
+      [['I', 'have', 'always', 'a coffee', 'in the morning.'], 2, 'I always have a coffee']] },
+    { id: 'p6b', type: 'text', h: 'Bonus ⭐ A message about you', do: 'Write 4–6 sentences to Elina: your area, your week, what you like doing.', ru: 'Напишите Элине 4–6 предложений о себе: ваш район, ваша неделя, что вы любите делать. Страница отмечает, что вы использовали.',
+      ex: 'We live in Jumeirah. There’s a lovely beach near our home. I usually walk there in the morning. I love reading and I want to learn to swim.',
+      rules: [[s => (s.match(/[.!?](\s|$)/g) || []).length >= 4, '4+ sentences'], [/\bthere (is|are|'s|isn't|aren't)\b/i, 'there is / are'],
+        [/\b(like|love|enjoy|hate)s? \w+ing\b/i, 'like / love + -ing'], [/\b(always|usually|often|sometimes|never)\b/i, 'always / often…']] }
+  ] }
+];
+
+/* ---------------- render parts ---------------- */
+const TASK = {};
+$('#tabs').innerHTML = `<button type="button" data-p="p0"><span class="n">★</span>Start</button>` +
+  PARTS.map((p, i) => `<button type="button" data-p="${p.id}"><span class="n">${i + 1}</span>${p.title}<span class="ck" id="ck-${p.id}"></span></button>`).join('');
+function remHTML(r) {
+  const scale = r.scale ? `<div class="scale mt" style="max-width:640px">${[['always', 7, '100%'], ['usually', 6, ''], ['often', 4, ''], ['sometimes', 2, ''], ['not often', 1, ''], ['never', 0, '0%']]
+    .map(([w, n, pc]) => `<div class="r"><span class="pc">${pc}</span><span class="sl ok" style="font-size:21px;min-height:46px">${w}</span><span class="dots">${Array.from({ length: 7 }, (_, k) => `<i class="${k < n ? 'f' : ''}"></i>`).join('')}</span></div>`).join('')}</div>` : '';
+  return `<div class="rem"><h2>💡 Remember: ${r.h}</h2>${scale}<div class="rr">${r.rows.map(([k, t]) => `<p><span class="k">${k}</span><span>${t}</span>${say(t.replace(/\(.*?\)/g, ''))}</p>`).join('')}</div><p class="ru">${r.ru}</p></div>`;
+}
+$('#main').innerHTML = `<section class="stage" id="p0">
+  <div class="sh"><h1>Review: Units 1–2 📚</h1></div>
+  <div class="card sun">
+    <h2>Hello! Who are you? 👋</h2>
+    <div class="hw-hello" id="hw-name"><button type="button" class="nm s" data-n="Sergey">💙 Sergey</button><button type="button" class="nm m" data-n="Marina">💗 Marina</button></div>
+  </div>
+</section>` + PARTS.map((p, i) => `<section class="stage" id="${p.id}">
+  <div class="sh"><h1>${p.em} ${p.title}</h1><span class="kick">${p.sub}</span></div>
+  ${p.rem ? remHTML(p.rem) : ''}
+  ${p.tasks.map((t, k) => `<div class="card" id="c-${t.id}"><div class="task-h"><h2><span class="ex">${i + 1}${String.fromCharCode(65 + k)}</span>${t.h}</h2><span class="pts" id="pts-${t.id}"></span></div>
+    <p class="do">${t.do}</p><p class="ru">${t.ru}</p><div id="${t.id}"></div></div>`).join('')}
+  <div class="partnav"><button type="button" class="btn" data-p="${i ? PARTS[i - 1].id : 'p0'}">← Back</button>${i < PARTS.length - 1 ? `<button type="button" class="btn hot" data-p="${PARTS[i + 1].id}">Next: ${PARTS[i + 1].title} →</button>` : `<button type="button" class="btn hot" id="copy2">📋 Copy my answers</button>`}</div>
+</section>`).join('');
+
+function go(id) {
+  if (id !== 'p0' && !NAME) { id = 'p0'; shake($('#hw-name')); }
+  TTS.stop();
+  $$('.stage').forEach(s => s.classList.toggle('on', s.id === id));
+  $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.p === id));
+  window.scrollTo({ top: 0 }); store.set(KEY + '-part', id);
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) go(b.dataset.p); });
+
+/* ---------------- task types ---------------- */
+const T = {};
+T.choice = (t, el) => {
+  const its = t.items.map((it, i) => ({ ...it, ans: it.o[0], ops: shuf(it.o, i * 7 + t.id.charCodeAt(2) + 3) }));
+  const full = it => it.q ? it.q.replace('___', it.ans) : it.ans;
+  const draw = () => {
+    const st = S(t.id, {});
+    el.innerHTML = `<div class="items ${t.cards ? 'cards' : ''}">` + its.map((it, i) => {
+      const s = st[i] || { tried: [] }, done = !!s.done;
+      const q = it.q ? it.q.replace('___', `<span class="gap ${done ? 'ok' : ''}">${done ? esc(it.ans) : '&nbsp;'}</span>`) : '';
+      return `<div class="ci ${done ? 'done' : ''}">${it.em ? `<div class="em">${it.em}</div>` : ''}${q || !it.em ? `<div class="q"><span class="n">${i + 1}</span><span class="tx">${q || '<span class="small">Which sentence is right?</span>'}</span>${done ? say(full(it)) : ''}</div>` : ''}
+        <div class="ops ${t.col ? 'col' : ''}">${it.ops.map(o => `<button type="button" data-i="${i}" data-o="${esc(o)}" class="${s.tried.includes(o) ? (o === it.ans ? 'ok' : 'no') : ''}" ${done ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div></div>`;
+    }).join('') + '</div>';
+  };
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-o]'); if (!b || !NAME) return;
+    const st = S(t.id, {}), i = +b.dataset.i, o = b.dataset.o, it = its[i], s = st[i] = st[i] || { tried: [] };
+    if (s.done) return;
+    if (!s.first) s.first = o;
+    if (!s.tried.includes(o)) s.tried.push(o);
+    if (o === it.ans) s.done = true; else shake(b);
+    save(); draw(); upd();
+  });
+  return {
+    draw, max: its.length,
+    score: () => its.filter((it, i) => (S(t.id, {})[i] || {}).first === it.ans).length,
+    done: () => its.every((_, i) => (S(t.id, {})[i] || {}).done),
+    report: () => its.map((it, i) => { const s = S(t.id, {})[i]; return `${i + 1}. ${!s ? '—' : s.first === it.ans ? it.ans + ' ✓' : `${s.first} ✗ → ${it.ans}`}`; })
+  };
+};
+
+T.pairs = (t, el) => {
+  const words = shuf(t.pairs.flat(), 11);
+  const pairOf = w => t.pairs.findIndex(p => p.includes(w));
+  let sel = null;
+  const draw = () => {
+    const st = S(t.id, { found: [], miss: 0 });
+    el.innerHTML = `<div class="pairs">${words.map(w => { const f = st.found.includes(pairOf(w)); return `<button type="button" data-w="${w}" class="${f ? 'ok' : sel === w ? 'sel' : ''}" ${f ? 'disabled' : ''}>${w}${f ? `<span class="pn">✓ pair ${st.found.indexOf(pairOf(w)) + 1}</span>` : ''}</button>`; }).join('')}</div>
+      <div class="found">${st.found.map(k => `<span>${t.pairs[k][0]} ↔ ${t.pairs[k][1]}</span>`).join('')}</div>`;
+  };
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-w]'); if (!b || !NAME) return;
+    const st = S(t.id, { found: [], miss: 0 }), w = b.dataset.w;
+    if (sel === null || sel === w) { sel = sel === w ? null : w; draw(); return; }
+    if (pairOf(sel) === pairOf(w)) { st.found.push(pairOf(w)); sel = null; save(); draw(); upd(); }
+    else { st.miss++; save(); const a = $(`[data-w="${sel}"]`, el); shake(a); shake(b); sel = null; setTimeout(draw, 360); upd(); }
+  });
+  return {
+    draw, max: t.pairs.length,
+    score: () => Math.max(0, S(t.id, { found: [], miss: 0 }).found.length - Math.ceil(S(t.id, { found: [], miss: 0 }).miss / 2)),
+    done: () => S(t.id, { found: [], miss: 0 }).found.length === t.pairs.length,
+    report: () => { const st = S(t.id, { found: [], miss: 0 }); return [`found ${st.found.length}/${t.pairs.length}, mistakes: ${st.miss}`]; }
+  };
+};
+
+T.order = (t, el) => {
+  const pool = shuf(t.lines.map((_, i) => i), 5);
+  const draw = () => {
+    const st = S(t.id, { n: 0, wrong: [] });
+    el.innerHTML = `<div class="ord"><div><h3>Lines</h3><div class="pool">${pool.filter(i => i >= st.n).map(i => `<button type="button" class="dl" data-l="${i}"><span class="tx">${esc(t.lines[i][1])}</span></button>`).join('') || '<p class="do">✓ Well done!</p>'}</div></div>
+      <div><h3>The conversation</h3><div class="done dlg-done">${t.lines.slice(0, st.n).map(([sp, tx]) => `<div class="dl"><span class="sp ${sp}">${sp}</span><span class="tx">${esc(tx)} ${say(tx)}</span></div>`).join('')}</div></div></div>
+      ${st.n === t.lines.length ? `<p class="small mt">Now read it aloud.</p>` : ''}`;
+  };
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-l]'); if (!b || !NAME) return;
+    const st = S(t.id, { n: 0, wrong: [] });
+    if (+b.dataset.l === st.n) { st.n++; save(); draw(); upd(); } else { if (!st.wrong.includes(st.n)) st.wrong.push(st.n); save(); shake(b); upd(); }
+  });
+  return {
+    draw, max: t.lines.length,
+    score: () => { const st = S(t.id, { n: 0, wrong: [] }); return Array.from({ length: st.n }, (_, i) => i).filter(i => !st.wrong.includes(i)).length; },
+    done: () => S(t.id, { n: 0, wrong: [] }).n === t.lines.length,
+    report: () => { const st = S(t.id, { n: 0, wrong: [] }); return [`${st.n}/${t.lines.length} lines, mistakes at lines: ${st.wrong.map(x => x + 1).join(', ') || 'none'}`]; }
+  };
+};
+
+T.scale = (t, el) => {
+  const pool = shuf(t.words.map((_, i) => i), 3);
+  const draw = () => {
+    const st = S(t.id, { n: 0, wrong: [] });
+    el.innerHTML = `<div class="scale">${t.words.map(([w, d], i) => `<div class="r"><span class="pc">${i === 0 ? '100%' : i === t.words.length - 1 ? '0%' : ''}</span><span class="sl ${i < st.n ? 'ok' : ''}">${i < st.n ? w : '?'}</span><span class="dots">${Array.from({ length: 7 }, (_, k) => `<i class="${k < d ? 'f' : ''}"></i>`).join('')}</span></div>`).join('')}</div>
+      <div class="scale-pool">${pool.filter(i => i >= st.n).map(i => `<button type="button" class="chip" data-s="${i}">${t.words[i][0]}</button>`).join('') || '<span class="res good">🎉 Great!</span>'}</div>`;
+  };
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-s]'); if (!b || !NAME) return;
+    const st = S(t.id, { n: 0, wrong: [] });
+    if (+b.dataset.s === st.n) { st.n++; save(); draw(); upd(); } else { if (!st.wrong.includes(st.n)) st.wrong.push(st.n); save(); shake(b); upd(); }
+  });
+  return {
+    draw, max: t.words.length,
+    score: () => { const st = S(t.id, { n: 0, wrong: [] }); return Array.from({ length: st.n }, (_, i) => i).filter(i => !st.wrong.includes(i)).length; },
+    done: () => S(t.id, { n: 0, wrong: [] }).n === t.words.length,
+    report: () => { const st = S(t.id, { n: 0, wrong: [] }); return [`${st.n}/${t.words.length}, mistakes: ${st.wrong.length}`]; }
+  };
+};
+
+T.gaps = (t, el) => {
+  let g = 0; const keys = [];
+  const html = t.items.map((parts, i) => {
+    const hint = parts[parts.length - 1];
+    return `<div class="s"><span class="n">${i + 1}</span>` + parts.slice(0, -1).map(p => {
+      if (typeof p === 'string') return esc(p);
+      keys.push(p); const k = g++;
+      return `<span class="gi"><input data-g="${k}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="gap" style="width:${Math.max(120, p[0].length * 15 + 30)}px"><span class="fix"></span></span>`;
+    }).join('') + ` <span class="hint">${esc(hint)}</span></div>`;
+  }).join('');
+  el.innerHTML = `<div class="hl1">${html}</div><div class="row mt"><button type="button" class="btn hot" id="${t.id}-ck">✓ Check</button><span class="res" id="${t.id}-res"></span></div>`;
+  const ok = (k, v) => keys[k].map(norm).includes(norm(v));
+  const check = (show = true) => {
+    const st = S(t.id, { v: {} }); let n = 0;
+    $$('input', el).forEach(x => {
+      const k = +x.dataset.g, v = st.v[k] || '', r = ok(k, v); if (r) n++;
+      if (show) { x.classList.toggle('ok', r); x.classList.toggle('no', !r && v.trim() !== ''); x.nextElementSibling.textContent = !r && v.trim() ? '→ ' + keys[k][0] : ''; }
+    });
+    if (show) { $(`#${t.id}-res`).textContent = `${n} / ${keys.length} ✓${n === keys.length ? ' 🎉' : ''}`; $(`#${t.id}-res`).classList.toggle('good', n === keys.length); st.checked = true; save(); }
+    upd(); return n;
+  };
+  el.addEventListener('input', e => { const x = e.target.closest('input'); if (!x) return; S(t.id, { v: {} }).v[x.dataset.g] = x.value; x.classList.remove('ok', 'no'); x.nextElementSibling.textContent = ''; save(); upd(); });
+  el.addEventListener('click', e => { if (e.target.closest(`#${t.id}-ck`)) check(true); });
+  return {
+    draw: () => { const st = S(t.id, { v: {} }); $$('input', el).forEach(x => { x.value = st.v[x.dataset.g] || ''; x.classList.remove('ok', 'no'); x.nextElementSibling.textContent = ''; }); $(`#${t.id}-res`).textContent = ''; if (st.checked) check(true); },
+    max: keys.length, check,
+    score: () => { const st = S(t.id, { v: {} }); return keys.filter((_, k) => ok(k, st.v[k] || '')).length; },
+    done: () => { const st = S(t.id, { v: {} }); return keys.every((_, k) => (st.v[k] || '').trim()); },
+    report: () => { const st = S(t.id, { v: {} }); let k = 0; return t.items.map((parts, i) => `${i + 1}. ` + parts.slice(0, -1).filter(p => typeof p !== 'string').map(() => { const v = (st.v[k] || '').trim(), r = ok(k, v), a = keys[k][0]; k++; return v ? (r ? v + ' ✓' : `${v} ✗ → ${a}`) : '—'; }).join(', ')); }
+  };
+};
+
+T.build = (t, el) => {
+  const pools = t.items.map((it, i) => shuf(it[0].map((_, k) => k), i + 4).join('') === it[0].map((_, k) => k).join('') ? it[0].map((_, k) => k).reverse() : shuf(it[0].map((_, k) => k), i + 4));
+  const sent = (it, seq) => seq.map(k => it[0][k]).join(' ') + it[1];
+  const right = (it, seq) => seq.length === it[0].length && seq.every((k, j) => it[0][k] === it[0][j]);
+  const draw = () => {
+    const st = S(t.id, {});
+    el.innerHTML = `<div class="bld">${t.items.map((it, i) => {
+      const s = st[i] || { seq: [] }, r = s.checked ? (right(it, s.seq) ? 'ok' : 'no') : '';
+      return `<div class="b ${r}"><div class="line">${s.seq.map((k, j) => `<button type="button" class="w" data-i="${i}" data-j="${j}">${esc(it[0][k])}</button>`).join('')}${s.seq.length ? `<b>${it[1]}</b>` : ''}</div>
+        <div class="bank2">${pools[i].filter(k => !s.seq.includes(k)).map(k => `<button type="button" class="w" data-i="${i}" data-k="${k}">${esc(it[0][k])}</button>`).join('')}</div>
+        <div class="fb" style="color:var(--${r === 'ok' ? 'ok' : 'bad'})">${r === 'ok' ? '✓ ' + esc(sent(it, s.seq)) + ' ' + say(sent(it, s.seq)) : r === 'no' ? '✗ Not yet. Tap a word to take it back and try again.' : ''}</div></div>`;
+    }).join('')}</div><div class="row mt"><button type="button" class="btn hot" id="${t.id}-ck">✓ Check</button><span class="res" id="${t.id}-res"></span></div>`;
+  };
+  el.addEventListener('click', e => {
+    if (e.target.closest(`#${t.id}-ck`)) {
+      const st = S(t.id, {}); t.items.forEach((_, i) => { st[i] = st[i] || { seq: [] }; st[i].checked = true; }); save(); draw();
+      const n = t.items.filter((it, i) => right(it, st[i].seq)).length; $(`#${t.id}-res`).textContent = `${n} / ${t.items.length} ✓${n === t.items.length ? ' 🎉' : ''}`; upd(); return;
+    }
+    const b = e.target.closest('button.w'); if (!b || !NAME) return;
+    const st = S(t.id, {}), i = +b.dataset.i, s = st[i] = st[i] || { seq: [] }; s.checked = false;
+    if (b.dataset.k !== undefined) s.seq.push(+b.dataset.k); else s.seq.splice(+b.dataset.j, 1);
+    save(); draw(); upd();
+  });
+  return {
+    draw, max: t.items.length,
+    score: () => t.items.filter((it, i) => right(it, (S(t.id, {})[i] || { seq: [] }).seq)).length,
+    done: () => t.items.every((it, i) => ((S(t.id, {})[i] || { seq: [] }).seq.length === it[0].length)),
+    report: () => t.items.map((it, i) => { const s = S(t.id, {})[i] || { seq: [] }; return `${i + 1}. ${s.seq.length ? sent(it, s.seq) : '—'} ${s.seq.length ? (right(it, s.seq) ? '✓' : '✗') : ''}`; })
+  };
+};
+
+T.mistake = (t, el) => {
+  const draw = () => {
+    const st = S(t.id, {});
+    el.innerHTML = `<div class="mk">${t.items.map(([tk, w, fix], i) => {
+      const s = st[i] || { tried: [] };
+      return `<div class="s ${s.done ? 'done' : ''}"><span class="n">${i + 1}</span>${tk.map((x, k) => `<button type="button" class="t ${s.tried.includes(k) ? (k === w ? 'ok' : 'no') : ''}" data-i="${i}" data-k="${k}" ${s.done ? 'disabled' : ''}>${esc(x)}</button>`).join(' ')}${s.done ? `<span class="fix">→ ${esc(fix)}</span>` : ''}</div>`;
+    }).join('')}</div>`;
+  };
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if (!b || !NAME) return;
+    const st = S(t.id, {}), i = +b.dataset.i, k = +b.dataset.k, s = st[i] = st[i] || { tried: [] };
+    if (s.done) return;
+    if (s.first === undefined) s.first = k;
+    if (!s.tried.includes(k)) s.tried.push(k);
+    if (k === t.items[i][1]) s.done = true; else shake(b);
+    save(); draw(); upd();
+  });
+  return {
+    draw, max: t.items.length,
+    score: () => t.items.filter((it, i) => (S(t.id, {})[i] || {}).first === it[1]).length,
+    done: () => t.items.every((_, i) => (S(t.id, {})[i] || {}).done),
+    report: () => t.items.map(([tk, w, fix], i) => { const s = S(t.id, {})[i]; return `${i + 1}. ${!s ? '—' : s.first === w ? `“${tk[w]}” ✓` : `“${tk[s.first]}” ✗ → “${tk[w]}” (${fix})`}`; })
+  };
+};
+
+T.pick = (t, el) => {
+  const draw = () => {
+    const st = S(t.id, { sel: {}, extra: '' });
+    el.innerHTML = `<div class="fq6">${t.rows.map((r, i) => `<div class="r"><span class="a">${esc(r)}</span><span class="o">${t.opts.map((o, k) => `<button type="button" data-i="${i}" data-k="${k}" class="${st.sel[i] === k ? 'on' : ''}">${esc(t.short ? t.short[k] : o)}</button>`).join('')}</span>
+      <span class="out">${st.sel[i] !== undefined ? esc(t.make(r, t.opts[st.sel[i]])) + ' ' + say(t.make(r, t.opts[st.sel[i]])) : ''}</span></div>`).join('')}</div>
+      ${t.extra ? `<div class="wr mt"><div class="r"><span class="n">✍️</span><input id="${t.id}-x" placeholder="${esc(t.extra)}" value="${esc(st.extra)}" autocomplete="off"></div></div>` : ''}`;
+  };
+  el.addEventListener('click', e => {
+    const b = e.target.closest('[data-k]'); if (!b || !NAME) return;
+    const st = S(t.id, { sel: {}, extra: '' }); st.sel[b.dataset.i] = +b.dataset.k; save(); draw(); upd();
+  });
+  el.addEventListener('input', e => { if (e.target.id === `${t.id}-x`) { S(t.id, { sel: {}, extra: '' }).extra = e.target.value; e.target.classList.toggle('ok', words(e.target.value) >= 4); save(); upd(); } });
+  return {
+    draw, max: t.rows.length + (t.extra ? 1 : 0),
+    score: () => { const st = S(t.id, { sel: {}, extra: '' }); return Object.keys(st.sel).length + (t.extra && words(st.extra) >= 4 ? 1 : 0); },
+    done: () => { const st = S(t.id, { sel: {}, extra: '' }); return Object.keys(st.sel).length === t.rows.length; },
+    report: () => { const st = S(t.id, { sel: {}, extra: '' }); return t.rows.map((r, i) => st.sel[i] !== undefined ? t.make(r, t.opts[st.sel[i]]) : `${r}: —`).concat(t.extra ? ['+ ' + (st.extra.trim() || '—')] : []); }
+  };
+};
+
+T.write = (t, el) => {
+  const draw = () => {
+    const st = S(t.id, { v: {} });
+    el.innerHTML = `<div class="wr">${t.lines.map((l, i) => `<div class="r"><span class="n">${i + 1}</span><input data-i="${i}" placeholder="${esc(l)}" value="${esc(st.v[i] || '')}" class="${words(st.v[i]) >= t.min ? 'ok' : ''}" autocomplete="off"></div>`).join('')}</div>
+`;
+  };
+  el.addEventListener('input', e => { const x = e.target.closest('input'); if (!x) return; S(t.id, { v: {} }).v[x.dataset.i] = x.value; x.classList.toggle('ok', words(x.value) >= t.min); save(); upd(); });
+  return {
+    draw, max: t.lines.length,
+    score: () => t.lines.filter((_, i) => words(S(t.id, { v: {} }).v[i]) >= t.min).length,
+    done: () => t.lines.every((_, i) => words(S(t.id, { v: {} }).v[i]) >= t.min),
+    report: () => t.lines.map((_, i) => `${i + 1}. ${(S(t.id, { v: {} }).v[i] || '').trim() || '—'}`)
+  };
+};
+
+T.text = (t, el) => {
+  const test = (r, s) => typeof r[0] === 'function' ? r[0](s) : r[0].test(s);
+  const marks = s => t.rules.map(r => `<span class="${test(r, s) ? 'on' : ''}">${test(r, s) ? '✓' : '○'} ${esc(r[1])}</span>`).join('');
+  const draw = () => {
+    const st = S(t.id, { v: '' });
+    el.innerHTML = `<div class="helps" style="margin-bottom:10px"><span><b>Example:</b> <i>${esc(t.ex)}</i> ${say(t.ex)}</span></div>
+      <div class="wr"><textarea id="${t.id}-t" placeholder="Write here…">${esc(st.v)}</textarea></div><div class="cklist" id="${t.id}-m">${marks(st.v)}</div>`;
+  };
+  el.addEventListener('input', e => { if (e.target.id !== `${t.id}-t`) return; S(t.id, { v: '' }).v = e.target.value; $(`#${t.id}-m`).innerHTML = marks(e.target.value); save(); upd(); });
+  return {
+    draw, max: t.rules.length,
+    score: () => t.rules.filter(r => test(r, S(t.id, { v: '' }).v)).length,
+    done: () => t.rules.every(r => test(r, S(t.id, { v: '' }).v)),
+    report: () => [(S(t.id, { v: '' }).v || '').trim() || '—']
+  };
+};
+
+PARTS.forEach(p => p.tasks.forEach(t => { TASK[t.id] = T[t.type](t, $('#' + t.id)); }));
+const MAX = Object.values(TASK).reduce((s, x) => s + x.max, 0);
+
+/* ---------------- totals ---------------- */
+function upd() {
+  let tot = 0;
+  PARTS.forEach(p => {
+    let all = true;
+    p.tasks.forEach(t => { const x = TASK[t.id], n = x.score(); tot += n; const b = $('#pts-' + t.id); b.textContent = `⭐ ${n} / ${x.max}`; b.classList.toggle('full', n === x.max); if (!x.done()) all = false; });
+    $('#ck-' + p.id).textContent = all ? '✓' : '';
+  });
+  $('#score').textContent = `⭐ ${tot} / ${MAX}`;
+  return tot;
+}
+function drawAll() {
+  $$('#hw-name .nm').forEach(b => b.classList.toggle('on', b.dataset.n === NAME));
+  $('#who-now').textContent = NAME ? (NAME === 'Sergey' ? '💙 ' : '💗 ') + NAME : '👤 Choose your name';
+  Object.values(TASK).forEach(x => x.draw()); upd();
+}
+$('#hw-name').addEventListener('click', e => {
+  const b = e.target.closest('[data-n]'); if (!b) return;
+  save(); NAME = b.dataset.n; store.set(KEY + '-last', NAME); ST = store.get(KEY + '-' + NAME, {}); drawAll(); go('p1');
+});
+
+function report() {
+  const L = ['Review homework · Units 1–2', 'Name: ' + (NAME || '—'), `Score: ${upd()} / ${MAX}`];
+  PARTS.forEach((p, i) => {
+    L.push('', `=== Part ${i + 1}: ${p.title} ===`);
+    p.tasks.forEach((t, k) => { const x = TASK[t.id]; L.push(`${i + 1}${String.fromCharCode(65 + k)} ${t.h} — ${x.score()}/${x.max}`); x.report().forEach(r => L.push('   ' + r)); });
+  });
+  return L.join('\n');
+}
+async function copyAll() {
+  const msg = $('#copied'), fb = $('#fallback');
+  if (!NAME) { msg.textContent = 'Choose your name first ☝️'; msg.style.color = 'var(--bad)'; go('p0'); return; }
+  msg.style.color = '';
+  Object.values(TASK).forEach(x => { if (x.check) x.check(true); });
+  const text = report();
+  try { await navigator.clipboard.writeText(text); msg.textContent = '✓ Copied! Now paste it in a message to Elina.'; fb.style.display = 'none'; }
+  catch (err) {
+    fb.value = text; fb.style.display = 'block'; fb.focus(); fb.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+    msg.textContent = ok ? '✓ Copied! Now paste it in a message to Elina.' : 'Select all the text below, copy it and send it to Elina.';
+  }
+}
+$('#copy').addEventListener('click', copyAll);
+$('#copy2').addEventListener('click', copyAll);
+
+drawAll();
+go(NAME ? store.get(KEY + '-part', 'p0') : 'p0');
+
+</script>
+</body>
+</html>
